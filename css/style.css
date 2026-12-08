@@ -877,9 +877,14 @@ footer.site-footer .disclaimer {
     display: none;
   }
 
-  table.matrix th[data-col],
   table.matrix td[data-col] {
     white-space: nowrap;
+  }
+
+  /* Spaltenkopf-Text (z.B. "Ablagerung – Anh. 5 Ziff. 2.3") darf umbrechen -
+     nur die Werte in den Datenzellen bleiben einzeilig (siehe oben) */
+  table.matrix thead th[data-col] {
+    white-space: normal;
   }
 }
 
